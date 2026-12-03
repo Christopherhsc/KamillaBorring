@@ -1,0 +1,25 @@
+:host {
+  display: block;
+}
+
+.eyebrow {
+  margin: 0 0 var(--heading-eyebrow-gap, 1.5rem);
+}
+
+h2 {
+  margin: 0;
+  font-size: var(--heading-size, clamp(2.75rem, 5.2vw, 5.25rem));
+  font-weight: var(--heading-weight, 400);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+
+  .heading-accent {
+    display: block;
+    margin-top: 0.1em;
+    color: var(--heading-accent-color, var(--color-rose));
+    font-family: var(--font-editorial);
+    font-style: italic;
+    letter-spacing: -0.035em;
+  }
+}

@@ -1,0 +1,9 @@
+@if (eyebrow()) {
+  <p class="eyebrow" [appContent]="eyebrow()"></p>
+}
+<h2 [id]="headingId()">
+  <span [appContent]="title()"></span>
+  @if (accent()) {
+    <span class="heading-accent" [appContent]="accent()"></span>
+  }
+</h2>

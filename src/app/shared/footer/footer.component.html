@@ -1,0 +1,94 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <a class="footer__brand" href="/#hero" aria-label="Borring Coaching – tilbage til toppen">
+        <img
+          [src]="content.logo"
+          alt="Borring Coaching"
+          width="1559"
+          height="1009"
+          loading="lazy"
+        />
+      </a>
+
+      <div class="footer__contact">
+        <h2 [appContent]="content.navn"></h2>
+        <p class="footer__role">
+          <span [appContent]="content.titel_linje_1"></span><br />
+          <span [appContent]="content.titel_linje_2"></span>
+        </p>
+        <address class="footer__contact-links">
+          @if (site.contactPhone; as phone) {
+            <a
+              [href]="'tel:' + phone"
+              [attr.aria-label]="'Ring til Kamilla på ' + site.contactPhoneLabel"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="m8 3 2 5-2.5 2a14 14 0 0 0 6.5 6.5l2-2.5 5 2v3a2 2 0 0 1-2 2C10 21 3 14 3 5a2 2 0 0 1 2-2h3Z"
+                />
+              </svg>
+              <span class="footer__contact-value">{{ site.contactPhoneLabel }}</span>
+              <span
+                class="footer__contact-short"
+                aria-hidden="true"
+                [appContent]="content.telefon_tekst"
+              ></span>
+            </a>
+          }
+          @if (site.contactEmail; as email) {
+            <a [href]="'mailto:' + email" [attr.aria-label]="'Skriv til ' + email">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              <span class="footer__contact-value">{{ email }}</span>
+              <span
+                class="footer__contact-short"
+                aria-hidden="true"
+                [appContent]="content.email_tekst"
+              ></span>
+            </a>
+          }
+          @if (site.instagramUrl) {
+            <a [href]="site.instagramUrl" [attr.aria-label]="'Instagram: ' + site.instagramHandle">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle class="instagram-dot" cx="17.5" cy="6.5" r="0.75" />
+              </svg>
+              <span class="footer__contact-value">{{ site.instagramHandle }}</span>
+              <span
+                class="footer__contact-short"
+                aria-hidden="true"
+                [appContent]="content.instagram_tekst"
+              ></span>
+            </a>
+          }
+        </address>
+      </div>
+
+      <div class="footer__booking">
+        <a class="button button--primary footer__booking-link" href="/#kontaktformular"
+          ><span [appContent]="content.booking_tekst"></span
+        ></a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <ul class="footer__focus" aria-label="Fokusområder">
+        <li><app-service-icon name="nutrition" /><span [appContent]="content.fokus[0]"></span></li>
+        <li><app-service-icon name="strength" /><span [appContent]="content.fokus[1]"></span></li>
+        <li>
+          <app-service-icon name="competition" /><span [appContent]="content.fokus[2]"></span>
+        </li>
+      </ul>
+      <div
+        class="footer__tagline content-copy"
+        contentMode="block"
+        [appContent]="content.tekst"
+      ></div>
+      <a class="footer__top" href="/#hero"><span [appContent]="content.til_toppen"></span></a>
+    </div>
+  </div>
+</footer>

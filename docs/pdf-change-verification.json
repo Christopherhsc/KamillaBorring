@@ -1,0 +1,216 @@
+{
+  "kilde": "Din afsnitstekst.pdf",
+  "kildesti": "/Users/chris/Downloads/Din afsnitstekst.pdf",
+  "dato": "2026-11-30",
+  "omfang": "Uafhængig sub-agent gennemgik alle syv PDF-sider visuelt, sammenholdt ændringsønskerne med kildefilerne og kontrollerede den lokale hjemmeside i Chrome.",
+  "samlet_status": "De konkrete tekst- og designændringer er gennemført lokalt. Trustpilot, direkte formularafsendelse og det ikke viste formulartrin er anført særskilt nedenfor.",
+  "offentliggjort": false,
+  "sider": [
+    {
+      "side": 1,
+      "punkter": [
+        {
+          "oenske": "Hvidt Borring Coaching-logo uden skrift under COACHING.",
+          "status": "verificeret",
+          "kontrol": "Ny billedfil borring-coaching-logo-white.png er indlæst og visuelt kontrolleret i menuen på mobil og desktop. Samme variant bruges i footeren."
+        },
+        {
+          "oenske": "Flyt Lad os tage en snak fra desktopmenuen til under forløbskortene.",
+          "status": "verificeret",
+          "kontrol": "Desktopknappen er fjernet fra toolbaren. Hero-knappens øverste kant ligger under kortenes nederste kant ved alle fem kontrollerede bredder. Knappen går til #kontaktformular; mobilmenuens kontaktadgang er bevaret."
+        },
+        {
+          "oenske": "BC som faneikon og Building Dreams i fanetitlen.",
+          "status": "verificeret",
+          "kontrol": "favicon.svg tegner BC. Både HTML-metadata og Angular-rutetitel er Borring Coaching – Building Dreams. Den faktisk viste document.title matcher ved alle fem bredder."
+        },
+        {
+          "oenske": "Klinisk Diætist og Personlig Træner som hero-overskrift.",
+          "status": "verificeret",
+          "kontrol": "Begge linjer vises; tidligere lille titel og Coach er fjernet fra hero-template."
+        },
+        {
+          "oenske": "Ny Building Dreams-introduktion.",
+          "status": "verificeret",
+          "kontrol": "Hele teksten fra PDF side 1 er i section_1.tekst og matcher den renderede intro."
+        },
+        {
+          "oenske": "Nye beskrivelser på Klient forløb og Atlet forløb.",
+          "status": "verificeret",
+          "kontrol": "Begge PDF-beskrivelser er i section_1.forloeb og matcher de renderede kort. Links til de to forløbssektioner er bevaret."
+        }
+      ]
+    },
+    {
+      "side": 2,
+      "punkter": [
+        {
+          "oenske": "Lysebrune forsikringsbokse med hvid grundtekst.",
+          "status": "verificeret",
+          "kontrol": "Begge kort har beregnet baggrund rgb(139, 108, 84), svarende til #8b6c54, og hvid tekst. PDF angiver ingen præcis farvekode."
+        },
+        {
+          "oenske": "Fjern de tre overmalede galleribilledtekster.",
+          "status": "verificeret",
+          "kontrol": "Alle tre billedtekstfelter er tomme i JSON og den renderede DOM; fotografier og rammer er bevaret."
+        },
+        {
+          "oenske": "Forkort sundhedsforsikringens note.",
+          "status": "verificeret",
+          "kontrol": "Noten lyder: Kontakt dit forsikringsselskab og spørg til dækning. Husk at få godkendelse inden opstart. Den overmalede formulering om autoriseret klinisk diætist er fjernet her."
+        }
+      ]
+    },
+    {
+      "side": 3,
+      "punkter": [
+        {
+          "oenske": "Fremtidig Trustpilot-rulle nederst i klientudtalelserne.",
+          "status": "afventer",
+          "kontrol": "PDF markerer integrationen som fremtidig og indeholder ingen profil, widget-ID eller anmeldelsesdata. Der er ikke indsat opdigtede Trustpilot-anmeldelser. Eksisterende klienthistorier er bevaret."
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "punkter": [
+        {
+          "oenske": "Træning & Muskelopbygning med Sporting Health Club-tilføjelse.",
+          "status": "verificeret",
+          "kontrol": "Ny titel, oprindelig beskrivelse og tilføjelsen om fysisk personlig træning er vist."
+        },
+        {
+          "oenske": "Kost & Ernæring med ny tekst om personlig kostvejledning, fleksibilitet og madro.",
+          "status": "verificeret",
+          "kontrol": "Titel og fuld beskrivelse stemmer med PDF og renderet DOM."
+        },
+        {
+          "oenske": "Vaner & Livsstil med ny tekst om holdbare vaner, struktur og små ændringer.",
+          "status": "verificeret",
+          "kontrol": "Titel og fuld beskrivelse stemmer med PDF og renderet DOM."
+        },
+        {
+          "oenske": "Sport & Posering med coachingtekst og fysisk undervisning i Sporting Health Club.",
+          "status": "verificeret",
+          "kontrol": "Titel og begge sætninger er vist i det fjerde kort. Den vandrette ydelsesliste er bevaret."
+        }
+      ]
+    },
+    {
+      "side": 5,
+      "punkter": [
+        {
+          "oenske": "Atletintro skal beskrive, at der lægges en plan for samspillet mellem kost, træning og hverdag.",
+          "status": "verificeret_med_sproglig_rettelse",
+          "kontrol": "PDF-formuleringen ligger vi en plan er rettet til lægger vi en plan for, hvordan. Det øvrige afsnit er bevaret."
+        },
+        {
+          "oenske": "Første atletpunkt: Ernæring til din sport og træning.",
+          "status": "verificeret",
+          "kontrol": "Den overmalede formulering Næring i forhold er erstattet korrekt."
+        },
+        {
+          "oenske": "Andet atletpunkt: Posering, præsentation og sceneperformance.",
+          "status": "verificeret",
+          "kontrol": "Punktet erstatter den tidligere tekst om energi og restitution. Tredje punkt er bevaret."
+        },
+        {
+          "oenske": "Afsluttende note: faglighed, struktur og plads til dig.",
+          "status": "verificeret",
+          "kontrol": "Nysgerrighed er erstattet af struktur, og den fulde note matcher den renderede tekst."
+        }
+      ]
+    },
+    {
+      "side": 6,
+      "punkter": [
+        {
+          "oenske": "Holdbare vaner i kontaktintroen.",
+          "status": "verificeret",
+          "kontrol": "Sundere er erstattet af holdbare på det markerede sted."
+        },
+        {
+          "oenske": "Kontaktformular med den leverede introduktion, målspørgsmål og fem målvalg.",
+          "status": "verificeret",
+          "kontrol": "Alle tekster er i section_6.kontaktformular. Målene kan kombineres med checkbokse; et tomt valg viser en forståelig fejl."
+        },
+        {
+          "oenske": "Nye svar på de første tre FAQ-spørgsmål.",
+          "status": "verificeret",
+          "kontrol": "Alle tre svar er sammenholdt med PDF og matcher den renderede DOM, herunder løbende sparring og svar inden for 24 timer."
+        },
+        {
+          "oenske": "Kan jeg få tilskud til et forløb? med tre nye svarafsnit.",
+          "status": "verificeret",
+          "kontrol": "Spørgsmålet og alle tre afsnit matcher. #tilskud er bevaret, og det eksisterende relevante danmark-link er bevaret."
+        },
+        {
+          "oenske": "Footerens titel, kontaktadresse, kontaktknap, Performance og Building Dreams.",
+          "status": "verificeret",
+          "kontrol": "Autoriseret Klinisk Diætist / & Personlig Træner vises. Synlig e-mail og mailto er kontakt@borringcoaching.dk. QR-området er erstattet af Lad os tage en snak til #kontaktformular. Performance vises med trofæikon, og taglinen er Building Dreams."
+        }
+      ]
+    },
+    {
+      "side": 7,
+      "punkter": [
+        {
+          "oenske": "Opfølgningsspørgsmål, Sporting Health Club-note og fire muligheder.",
+          "status": "verificeret",
+          "kontrol": "Personlig træning, Online coaching, Poseringsundervisning og Ernæringsvejledning findes som radiovalg. Valget bevares ved frem- og tilbagenavigation."
+        },
+        {
+          "oenske": "Fire trin med fremdrift og tilbageknapper.",
+          "status": "verificeret_med_antagelse",
+          "kontrol": "Fire trin er implementeret. PDF viser trin 1, 2 og 4; trin 3 er foreløbigt et valgfrit tekstfelt om hverdag og mål."
+        },
+        {
+          "oenske": "Kontakttrin med fornavn, efternavn, e-mail, telefon og land.",
+          "status": "verificeret",
+          "kontrol": "De fire kontaktfelter er påkrævede; e-mail valideres. Land har Danmark som startværdi og en tilkoblet native datalist med otte landeforslag. Frit landvalg er fortsat muligt. Browseren bekræftede både listen og indtastning af et land uden for forslagene."
+        },
+        {
+          "oenske": "Indsendelse af formularen.",
+          "status": "afventer_direkte_afsendelse",
+          "kontrol": "Der er ingen leveret formularservice eller backend. Den tydeligt mærkede Åbn e-mail-knap klargør i stedet en mail til kontakt@borringcoaching.dk med alle valgte og udfyldte svar. Brugeren skal selv sende mailen i sit mailprogram; hjemmesiden viser ikke en falsk afsendelsesbekræftelse."
+        }
+      ]
+    }
+  ],
+  "browserkontrol": {
+    "adresse": "http://127.0.0.1:4300/",
+    "browser": "Installeret Google Chrome via Playwright",
+    "skaermbredder_px": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "runtimefejl": 0,
+    "vandret_overflow": false,
+    "billeder": "Alle img-elementer blev indlæst og havde naturalWidth større end nul.",
+    "tekstkontrol": "11 grupper af renderede tekster matchede indholdsguiden: hero-intro, begge hero-kort, forsikringsnote, alle fire ydelsesbeskrivelser, atletintro, atletpunkter, forløbsnote, kontaktintro, alle FAQ-svar, formularintro og footer-tagline.",
+    "formular": "Kontrolleret tomme påkrævede valg, kontaktvalidering, 4-trinsnavigation, bevarelse af to valgte mål/opfølgning/fritekst, Danmark som startværdi og komplet mailto-indhold. Landefeltets datalist med otte forslag og fri indtastning blev genkontrolleret efter den sidste ændring. Ingen e-mail blev sendt.",
+    "visuel_kontrol": "Friske screenshots af hero, målvalg og kontaktfelter blev gennemset ved 390 og 1440 px. Hero-logo, tekst, kort og flyttet kontaktknap er synlige; atletkortets tekst er mørk og læsbar.",
+    "fund_rettet": "Audit fandt en gammel Angular-rutetitel, der overskrev HTML-titlen. Hovedagenten rettede den, og den nye document.title er genkontrolleret på alle fem bredder."
+  },
+  "afventende_og_antagelser": [
+    "Trustpilot kræver den rigtige profil eller widgetopsætning; integrationen er markeret som fremtidig i PDF.",
+    "Direkte formularafsendelse kræver en aftalt formularservice eller backend. Den nuværende e-mailfunktion er et eksplicit alternativ og er ikke direkte serverafsendelse.",
+    "Det præcise indhold af formularens trin 3 mangler i PDF. Det foreløbige valg er et valgfrit fritekstfelt.",
+    "PDF leverer ikke en landeliste. Landefeltet har derfor otte dropdown-forslag med Danmark som standard samt fri indtastning af andre lande.",
+    "PDF angiver lysebrune forsikringskort uden farvekode; den valgte farve er #8b6c54 med hvid grundtekst.",
+    "Hvide overmalinger i PDF er behandlet som redaktionsmarkeringer, ikke som nye hvide bokse i sidens design.",
+    "Eksisterende bookingdestinationer i forløbskortene er bevaret; den flyttede hero-kontaktknap og footerens nye kontaktknap åbner kontaktformularen.",
+    "De eksisterende skrifttyper, fotografier, videohistorier og øvrige lokale designvalg er bevaret bortset fra de efterspurgte ændringer."
+  ],
+  "projektkontroller_oplyst_af_hovedagent": {
+    "hele_playwrightpakken": "50 tests bestod på mobil og desktop før de sidste isolerede titel- og datalistændringer.",
+    "fanetitel_regression": "To yderligere sideload-tests bestod efter ændringen af Angular-rutetitlen.",
+    "sidste_formularaendring": "16 berørte formular- og indholdstests bestod efter tilføjelsen af landeforslag.",
+    "typecheck": "npm run typecheck bestod efter de sidste ændringer.",
+    "build": "npm run build bestod efter de sidste ændringer.",
+    "produktionsindhold": "indholdsguide.json i produktionsoutputtet er byte-identisk med kildefilen."
+  }
+}

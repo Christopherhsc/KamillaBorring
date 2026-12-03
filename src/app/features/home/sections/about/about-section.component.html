@@ -1,0 +1,150 @@
+<section class="about section" id="moed-kamilla" aria-labelledby="about-title" tabindex="-1">
+  <div class="container">
+    <p class="eyebrow section-label" appScrollReveal [appContent]="content.etiket"></p>
+    <div class="about-layout">
+      <div
+        #gallery
+        id="about-gallery"
+        class="gallery"
+        [class.is-reveal-ready]="motionEnabled()"
+        [class.is-visible]="visible()"
+        role="group"
+        aria-label="Kamilla på scenen og i træningscenteret"
+      >
+        <figure class="portrait reveal-card">
+          <img
+            [src]="content.billede"
+            alt="Kamilla smiler i blå konkurrencebikini under scenelyset."
+            width="1638"
+            height="2048"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        @for (photo of photos; track photo.src; let index = $index) {
+          <figure
+            class="photo-card reveal-card"
+            [attr.data-photo-index]="index"
+            [style.--reveal-delay]="(index + 1) * 650 + 'ms'"
+          >
+            <img
+              [src]="photo.src"
+              [alt]="photo.alt | contentText"
+              [style.object-position]="photo.position"
+              width="1365"
+              height="2048"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption [appContent]="photo.caption"></figcaption>
+          </figure>
+        }
+      </div>
+      <div class="about-copy">
+        <app-section-heading
+          appScrollReveal
+          eyebrow=""
+          [title]="content.overskrift"
+          [accent]="content.navn"
+          headingId="about-title"
+        />
+        <div class="biography">
+          <div
+            class="content-copy"
+            appScrollReveal
+            [revealDelay]="100"
+            contentMode="block"
+            [appContent]="content.tekst[0]"
+          ></div>
+          <div
+            class="content-copy"
+            appScrollReveal
+            [revealDelay]="180"
+            contentMode="block"
+            [appContent]="content.tekst[1]"
+          ></div>
+          <div
+            class="content-copy"
+            appScrollReveal
+            [revealDelay]="260"
+            contentMode="block"
+            [appContent]="content.tekst[2]"
+          ></div>
+          <div
+            class="content-copy"
+            appScrollReveal
+            [revealDelay]="340"
+            contentMode="block"
+            [appContent]="content.tekst[3]"
+          ></div>
+        </div>
+        <div class="insurance-cards">
+          <article class="insurance-card" appScrollReveal [revealDelay]="100">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 26S5 19 5 11.5a6 6 0 0 1 11-3 6 6 0 0 1 11 3C27 19 16 26 16 26Z" />
+              <path d="m11 16 3 3 7-7" />
+            </svg>
+            <h3 [appContent]="content.forsikringer[0].titel"></h3>
+            <div
+              class="content-copy"
+              contentMode="block"
+              [appContent]="content.forsikringer[0].tekst"
+            ></div>
+            <div class="insurance-card__links">
+              <a href="/#tilskud" class="text-link" [appContent]="content.forsikringer[0].knap"></a>
+              <a
+                href="https://www.sygeforsikring.dk/tilskud/kliniske"
+                class="text-link"
+                [appContent]="content.forsikringer[0].ekstra_knap"
+              ></a>
+            </div>
+          </article>
+          <article class="insurance-card" appScrollReveal [revealDelay]="200">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="m16 4 10 4v8c0 5-6 10-10 12C12 26 6 21 6 16V8L16 4Z" />
+              <path d="m11 15 3 3 7-7" />
+            </svg>
+            <h3 [appContent]="content.forsikringer[1].titel"></h3>
+            <div
+              class="content-copy"
+              contentMode="block"
+              [appContent]="content.forsikringer[1].tekst"
+            ></div>
+            <a href="/#tilskud" class="text-link" [appContent]="content.forsikringer[1].knap"></a>
+            <div
+              class="insurance-card__note content-copy"
+              contentMode="block"
+              [appContent]="content.forsikringer[1].note"
+            ></div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <dl class="qualifications" aria-label="Kamillas faglige baggrund">
+      <div appScrollReveal>
+        <dt [appContent]="content.uddannelse[0].titel"></dt>
+        <dd
+          class="content-copy"
+          contentMode="block"
+          [appContent]="content.uddannelse[0].tekst"
+        ></dd>
+      </div>
+      <div appScrollReveal [revealDelay]="100">
+        <dt [appContent]="content.uddannelse[1].titel"></dt>
+        <dd
+          class="content-copy"
+          contentMode="block"
+          [appContent]="content.uddannelse[1].tekst"
+        ></dd>
+      </div>
+      <div appScrollReveal [revealDelay]="200">
+        <dt [appContent]="content.uddannelse[2].titel"></dt>
+        <dd
+          class="content-copy"
+          contentMode="block"
+          [appContent]="content.uddannelse[2].tekst"
+        ></dd>
+      </div>
+    </dl>
+  </div>
+</section>

@@ -1,0 +1,149 @@
+<section class="testimonials" id="klienter" aria-labelledby="testimonials-title" tabindex="-1">
+  <div
+    class="testimonial-story section"
+    [style.--story-transition-duration]="transitionDuration + 'ms'"
+  >
+    <div #clientMedia class="story-media">
+      @for (story of stories; track $index; let index = $index) {
+        <div
+          class="story-media-layer"
+          [class.is-active]="selectedStory() === index"
+          [attr.aria-hidden]="selectedStory() !== index"
+        >
+          <picture class="story-poster" [attr.aria-hidden]="videoFrames()[index]">
+            <source
+              media="(max-width: 600px)"
+              [srcset]="story.posterPortrait"
+              width="720"
+              height="1280"
+            />
+            <img
+              [src]="story.posterWide"
+              [alt]="story.description | contentText"
+              width="1600"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <video
+            #clientVideo
+            [attr.id]="selectedStory() === index ? 'client-training-video' : null"
+            class="story-video"
+            [class.has-frame]="videoFrames()[index]"
+            muted
+            loop
+            playsinline
+            preload="none"
+            [attr.aria-label]="story.description | contentText"
+            (playing)="videoStarted(index)"
+            (error)="videoFailed(index)"
+          ></video>
+        </div>
+      }
+    </div>
+    <div class="container story-container">
+      <div class="story-copy">
+        <p class="eyebrow" appScrollReveal [appContent]="content.etiket"></p>
+        <h2 id="testimonials-title" appScrollReveal [revealDelay]="160">
+          <span [appContent]="content.overskrift"></span>{{ ' '
+          }}<em [appContent]="content.fremhaevet"></em>
+        </h2>
+        <div
+          id="client-story-content"
+          class="story-quotes"
+          appScrollReveal
+          [revealDelay]="320"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          @for (story of stories; track $index; let index = $index) {
+            <div
+              class="story-quote-panel"
+              [class.is-active]="selectedStory() === index"
+              [attr.aria-hidden]="selectedStory() !== index"
+            >
+              <figure class="client-quote">
+                <blockquote
+                  class="content-copy quote-copy"
+                  contentMode="block"
+                  [appContent]="story.quote"
+                ></blockquote>
+                <figcaption>
+                  <span class="quote-rule" aria-hidden="true"></span>
+                  <span [appContent]="story.name"></span>
+                  <app-star-rating />
+                </figcaption>
+              </figure>
+            </div>
+          }
+        </div>
+        <div class="reviews-action" appScrollReveal [revealDelay]="500">
+          @if (reviewsUrl) {
+            <p id="trustpilot-caption" [appContent]="content.trustpilot_tekst"></p>
+            <a
+              class="button trustpilot-button"
+              [href]="reviewsUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-describedby="trustpilot-caption"
+            >
+              <img
+                [src]="content.trustpilot_logo"
+                [alt]="content.knap | contentText"
+                width="144"
+                height="36"
+              />
+            </a>
+          } @else {
+            <button
+              class="button button--primary"
+              type="button"
+              aria-controls="reviews-notice"
+              [attr.aria-expanded]="showReviewsNotice()"
+              (click)="showReviewsNotice.set(!showReviewsNotice())"
+            >
+              <span [appContent]="content.knap"></span>
+            </button>
+            <div
+              class="content-copy reviews-notice"
+              id="reviews-notice"
+              [hidden]="!showReviewsNotice()"
+              role="status"
+              contentMode="block"
+              [appContent]="content.besked"
+            ></div>
+          }
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <nav class="story-navigation" aria-label="Vælg klienthistorie">
+        <span class="story-counter" aria-hidden="true">
+          <span>0{{ selectedStory() + 1 }}</span> /
+          <span>{{ storyTotal }}</span>
+        </span>
+        <div class="story-chapters">
+          @for (story of stories; track $index; let index = $index) {
+            <button
+              class="story-chapter"
+              type="button"
+              aria-controls="client-story-content client-training-video"
+              [attr.aria-label]="
+                'Vis afsnit ' +
+                (index + 1) +
+                ': ' +
+                (story.placeholder ? 'Eksempel' : (story.name | contentText))
+              "
+              [attr.aria-current]="selectedStory() === index"
+              [title]="(content.afsnit | contentText) + ' ' + (index + 1)"
+              (click)="selectStory(index)"
+            >
+              <span aria-hidden="true"></span>
+            </button>
+          }
+        </div>
+      </nav>
+    </div>
+  </div>
+</section>

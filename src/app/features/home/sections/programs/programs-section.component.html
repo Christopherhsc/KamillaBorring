@@ -1,0 +1,39 @@
+<section class="programs section" id="forloeb" tabindex="-1" aria-labelledby="programs-title">
+  <div class="container">
+    <app-section-heading
+      [eyebrow]="content.etiket"
+      [title]="content.overskrift"
+      [accent]="content.fremhaevet"
+      headingId="programs-title"
+    />
+    <div class="programs__grid">
+      @for (program of programs; track program.id; let last = $last) {
+        <article
+          class="program"
+          [class.program--dark]="last"
+          [id]="program.id"
+          tabindex="-1"
+          [attr.aria-labelledby]="program.id + '-title'"
+        >
+          <p class="eyebrow" [appContent]="program.eyebrow"></p>
+          <h3 [id]="program.id + '-title'" [appContent]="program.title"></h3>
+          <div class="content-copy" contentMode="block" [appContent]="program.description"></div>
+          <ul>
+            @for (item of program.focus; track item) {
+              <li class="content-copy" contentMode="block" [appContent]="item"></li>
+            }
+          </ul>
+          <a
+            class="button"
+            [class.button--primary]="last"
+            [class.button--outline]="!last"
+            [href]="bookingHref"
+          >
+            <span [appContent]="content.knap"></span>
+          </a>
+        </article>
+      }
+    </div>
+    <div class="programs__note content-copy" contentMode="block" [appContent]="content.tekst"></div>
+  </div>
+</section>

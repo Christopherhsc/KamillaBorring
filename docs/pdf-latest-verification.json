@@ -1,0 +1,353 @@
+{
+  "kilde": "SENESTE.pdf",
+  "kildesti": "/Users/chris/Desktop/SENESTE.pdf",
+  "pdf_sha256": "e7fac4074b634a6b6a50a47b903dc90d282a4e7f9694dc60143e3fb0394092ee",
+  "dato": "2026-12-03",
+  "offentliggjort": false,
+  "omfang": "Alle syv PDF-sider er læst som tekst og gennemgået visuelt. Tekst i rasterbilleder og redaktionsmarkeringer er sammenholdt med den synlige hjemmeside. Senere aftalte funktioner og designvalg er bevaret. Kontrollen gælder PDF’ens viste og rettede tekstområder, ikke indhold uden for udsnittene.",
+  "samlet_status": "Bestået. Ingen resterende utilsigtede tekstafvigelser fundet i PDF’ens viste og rettede områder. Den tidligere indholdsguide havde flere gamle værdier, selv om gennemgangen fra 1. december beskrev dem som rettet; de er nu genoprettet og uafhængigt verificeret i det færdige build.",
+  "sider": [
+    {
+      "side": 1,
+      "status": "verificeret",
+      "fund": [
+        "Klinisk Diætist / Personlig Træner, den fulde Building Dreams-introduktion og begge forløbsbeskrivelser matcher PDF’en.",
+        "Hvidt logo, kontaktknap under kortene og den senere aftalte BC-favicon/fanetitel er bevaret."
+      ]
+    },
+    {
+      "side": 2,
+      "status": "verificeret_med_senere_designvalg",
+      "fund": [
+        "Alle tre galleribilledtekster er tomme. Fotografier, alt-tekster og billedrammer er bevaret.",
+        "Forsikringsnoten lyder: Kontakt dit forsikringsselskab og spørg til dækning. Husk at få godkendelse inden opstart.",
+        "Den viste biografitekst og forsikringskort er gennemgået. Senere aftalte grønne kort med hvid tekst er bevaret."
+      ]
+    },
+    {
+      "side": 3,
+      "status": "verificeret_med_senere_designvalg",
+      "fund": [
+        "Agnes’ udtalelse matcher PDF’ens rastertekst.",
+        "Den senere aftalte Trustpilot-knap og overtekst er bevaret. PDF’ens fremtidige Trustpilot-karrusel er fortsat ikke indført."
+      ]
+    },
+    {
+      "side": 4,
+      "status": "verificeret",
+      "fund": [
+        "Alle fire ydelsestitler og kortbeskrivelser matcher PDF’en.",
+        "Træning & Muskelopbygning viser: Jeg tilbyder fysisk personlig træning i Sporting Health Club.",
+        "Sport & Posering viser: Jeg tilbyder fysisk undervisning i Sporting Health Club.",
+        "De selvstændige artikeltekster og artikeldialoger er bevaret."
+      ]
+    },
+    {
+      "side": 5,
+      "status": "verificeret_med_aftalt_sproglig_rettelse",
+      "fund": [
+        "Atletforløbet har den nye plan-formulering og punkterne Ernæring til din sport og træning samt Posering, præsentation og sceneperformance.",
+        "Den tidligere aftalte sproglige rettelse lægger vi en plan for, hvordan er bevaret i stedet for PDF’ens ligger vi en plan for hvordan.",
+        "Fællesnoten bruger faglighed, struktur og plads til dig."
+      ]
+    },
+    {
+      "side": 6,
+      "status": "verificeret",
+      "fund": [
+        "Kontaktintroen bruger holdbare vaner. Formularintroen og målvalgene matcher.",
+        "Alle fire FAQ-svar er genoprettet. Kan jeg få tilskud til et forløb? har igen tre svarafsnit; #tilskud og forsikringslinket er bevaret.",
+        "Footer viser Autoriseret Klinisk Diætist / & Personlig Træner, kontakt@borringcoaching.dk, Lad os tage en snak, Performance og Building Dreams."
+      ]
+    },
+    {
+      "side": 7,
+      "status": "verificeret_med_senere_formularvalg",
+      "fund": [
+        "Sporting Health Club-noten er korrekt. Formularvalgene hedder Personlig Træning, Online Coaching, Poseringsundervisning og Ernæringsvejledning.",
+        "Senere aftaler om flere valg, Send henvendelse/Web3Forms og fire kontaktfelter uden land er bevaret.",
+        "Trin 3 er fortsat et valgfrit fritekstfelt, fordi PDF’en ikke viser det."
+      ]
+    }
+  ],
+  "rettede_indholdsfelter": [
+    "section_1.overskrift",
+    "section_1.fremhaevet",
+    "section_1.tekst",
+    "section_1.forloeb.0.tekst",
+    "section_1.forloeb.1.tekst",
+    "section_2.billeder.0.tekst",
+    "section_2.billeder.1.tekst",
+    "section_2.billeder.2.tekst",
+    "section_2.forsikringer.1.note",
+    "section_4.ydelser.0.titel",
+    "section_4.ydelser.0.tekst",
+    "section_4.ydelser.1.titel",
+    "section_4.ydelser.1.tekst",
+    "section_4.ydelser.2.titel",
+    "section_4.ydelser.2.tekst",
+    "section_4.ydelser.3.titel",
+    "section_4.ydelser.3.tekst",
+    "section_5.forloeb.1.tekst",
+    "section_5.forloeb.1.punkter.0",
+    "section_5.forloeb.1.punkter.1",
+    "section_5.tekst",
+    "section_6.tekst",
+    "section_6.spoergsmaal.0.svar.0",
+    "section_6.spoergsmaal.1.svar.0",
+    "section_6.spoergsmaal.2.svar.0",
+    "section_6.spoergsmaal.3.spoergsmaal",
+    "section_6.spoergsmaal.3.svar.0",
+    "section_6.spoergsmaal.3.svar.1",
+    "section_6.spoergsmaal.3.svar.2 (gendannet afsnit)",
+    "section_7.titel_linje_1",
+    "section_7.titel_linje_2",
+    "section_7.booking_tekst",
+    "section_7.tekst",
+    "section_7.fokus.2",
+    "section_6.kontaktformular.opfoelgning.0",
+    "section_6.kontaktformular.opfoelgning.1"
+  ],
+  "bevidste_afvigelser_og_afgraensning": [
+    "PDF’ens ligger vi en plan er bevaret i den tidligere aftalte sproglige rettelse lægger vi en plan for, hvordan",
+    "Grønne forsikringskort og eksisterende responsive design bevares efter senere aftaler",
+    "Trustpilot-knap, artikelknapper og dialoger, formularens flere valg, Send henvendelse/Web3Forms og udeladt landefelt er senere aftalte tilføjelser/ændringer",
+    "PDF’ens instruktionsnoter og hvide redaktionsmarkeringer er ikke offentligt indhold",
+    "PDF’en viser ikke hele biografiens begyndelse, uddannelsesrækken, Sofies historie, formularens trin 3 eller alle øvrige hjælpetekster; disse er bevaret og kan ikke certificeres 1-1 ud fra SENESTE.pdf"
+  ],
+  "struktur": "Tilskudssvaret er genoprettet fra to til tre afsnit. Valideringen og FAQ-adapteren håndterer dette gennem den nye indbyggede JSON. Det er nødvendigt at udgive det nye build, ikke kun udskifte JSON i et ældre build. Andre nøgler, datatyper og listelængder er bevaret.",
+  "maskinel_pdf_kontrol": [
+    {
+      "side": 1,
+      "felt": "section_1.overskrift",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 1,
+      "felt": "section_1.fremhaevet",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 1,
+      "felt": "section_1.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 1,
+      "felt": "section_1.forloeb.0.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 1,
+      "felt": "section_1.forloeb.1.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.0.titel",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.1.titel",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.2.titel",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.3.titel",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.0.svar.0",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.1.svar.0",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.2.svar.0",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.3.svar.0",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.3.svar.1",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.3.svar.2",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.spoergsmaal.3.spoergsmaal",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 6,
+      "felt": "section_6.kontaktformular.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.1.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.2.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.3.tekst",
+      "matcher_pdf_tekst": true
+    },
+    {
+      "side": 4,
+      "felt": "section_4.ydelser.0.tekst",
+      "matcher_pdf_tilfoejelse": true,
+      "note": "Første sætning er rastertekst og er sammenholdt visuelt med PDF-side 4."
+    }
+  ],
+  "browserkontrol": {
+    "status": "bestaaet",
+    "grundlag": "Færdigt produktionsbuild på lokal server, Google Chrome via Playwright.",
+    "skaermbredder_px": [
+      320,
+      390,
+      768,
+      820,
+      1024,
+      1440
+    ],
+    "indhold": "Hovedagenten kontrollerede renderede værdier mod indholdsguiden. Subagenten skrev uafhængige forventninger direkte fra PDF’en og kontrollerede det sidste build.",
+    "billeder": "Alle 14 img-elementer er indlæst uden fejl.",
+    "layout": "Ingen vandret overflow. Et langt ord gik først ud over heroens atletkort ved 320 px; overflow-wrap: anywhere på kortenes beskrivelser retter dette uden ændret skriftstørrelse eller afstande. Genkontrolleret visuelt og geometrisk.",
+    "runtimefejl": 0
+  },
+  "projektkontroller": {
+    "status": "bestaaet",
+    "typecheck": "npm run typecheck bestod på endelige kildefiler.",
+    "build": "npm run build bestod. Eksisterende advarsel: testimonials-section.component.scss overskrider 4 kB-budgettet med 118 bytes; denne fil er uændret.",
+    "playwright": "Hele pakken: 86 bestået, 2 null-key-scenarier sprunget over fordi arbejdsnøglen er konfigureret. Begge null-key-scenarier bestod efterfølgende i en isoleret kopi på mobil og desktop. Efter linjeombrydningsrettelsen bestod 8 berørte layout/navigationtests; efter sidste labelrettelse bestod alle 22 relevante formulartests.",
+    "tests_opdateret": "Indholdstestens biografiselector følger nu den eksisterende content-copy-div. Den eksisterende 320 px-test kontrollerer desuden, at heroens kortbeskrivelser bliver inden for deres egne bokse.",
+    "produktionsfiler": "indholdsguide.json i dist/kamilla-borring/browser er byte-identisk med kildefilen.",
+    "indholdsguide_sha256": "f116c1a7c98780745901776eadd4ec062531622b0f8f9f828418099b5a9e8a57",
+    "rigtige_mails_sendt": false,
+    "offentliggjort": false
+  },
+  "uafhaengig_subagent": {
+    "agent": "/root/verify_final_pdf",
+    "dato": "2026-12-03",
+    "kilde": "/Users/chris/Desktop/SENESTE.pdf",
+    "pdf_sha256": "e7fac4074b634a6b6a50a47b903dc90d282a4e7f9694dc60143e3fb0394092ee",
+    "resultat": "Bestået: ingen resterende utilsigtede tekstafvigelser fundet i de områder, der er vist eller rettet i PDF’en.",
+    "metode": "Alle syv sider gennemset visuelt samt som PDFKit-tekst. Browserforventninger er skrevet direkte fra PDF’en og sammenholdt med det færdige produktionsbuild; de importerer ikke den ændrede indholdsguide som forventet tekst.",
+    "kontrollerede_omraader": [
+      "Heroens to overskriftslinjer, Building Dreams-introduktion og begge forløbsbeskrivelser",
+      "Tom billedtekst på alle tre billeder i sektion 2; forkortet forsikringsnote",
+      "Agnes’ uændrede klientudtalelse sammenholdt visuelt med PDF side 3",
+      "Alle fire ydelsestitler og kortbeskrivelser, herunder Sporting Health Club på kort 1 og 4",
+      "Atletintroduktion, tre punkter og fælles forløbsnote",
+      "Kontaktintroduktion, alle FAQ-spørgsmål og seks svarafsnit, formularintroduktion",
+      "Formularens Sporting Health Club-note, fire valg inklusive Personlig Træning og Online Coaching",
+      "Footerens titel, kontaktknap, Performance og Building Dreams"
+    ],
+    "bevidste_afvigelser": [
+      "PDF’ens ligger vi en plan er bevaret i den tidligere aftalte sproglige rettelse lægger vi en plan for, hvordan",
+      "Grønne forsikringskort og eksisterende responsive design bevares efter senere aftaler",
+      "Trustpilot-knap, artikelknapper og dialoger, formularens flere valg, Send henvendelse/Web3Forms og udeladt landefelt er senere aftalte tilføjelser/ændringer",
+      "PDF’ens instruktionsnoter og hvide redaktionsmarkeringer er ikke offentligt indhold",
+      "PDF’en viser ikke hele biografiens begyndelse, uddannelsesrækken, Sofies historie, formularens trin 3 eller alle øvrige hjælpetekster; disse er bevaret og kan ikke certificeres 1-1 ud fra SENESTE.pdf"
+    ],
+    "browser": [
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "images": 14,
+        "galleryCaptions": [
+          "",
+          "",
+          ""
+        ],
+        "formCountry": false,
+        "cardTextFits": true,
+        "errors": [],
+        "status": "passed"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "images": 14,
+        "galleryCaptions": [
+          "",
+          "",
+          ""
+        ],
+        "formCountry": false,
+        "cardTextFits": true,
+        "errors": [],
+        "status": "passed"
+      },
+      {
+        "width": 820,
+        "scrollWidth": 820,
+        "images": 14,
+        "galleryCaptions": [
+          "",
+          "",
+          ""
+        ],
+        "formCountry": false,
+        "cardTextFits": true,
+        "errors": [],
+        "status": "passed"
+      },
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "images": 14,
+        "galleryCaptions": [
+          "",
+          "",
+          ""
+        ],
+        "formCountry": false,
+        "cardTextFits": true,
+        "errors": [],
+        "status": "passed"
+      }
+    ],
+    "visuel_genkontrol": "Hero, galleribilleder, ydelseskort og footer gennemset ved mobil og desktop. Heroens lokale tekstoverflow ved 320 px er rettet af hovedagenten og genkontrolleret visuelt og geometrisk i det sidste build.",
+    "kildeaendringer_af_subagent": false,
+    "rigtige_mails_sendt": false,
+    "offentliggjort": false
+  },
+  "afventer": [
+    "Eventuel senere indlejret Trustpilot-karrusel. Den eksisterende profilknap er konfigureret.",
+    "Præcist indhold til formularens trin 3.",
+    "Web3Forms-modtagerens faktiske indbakkelevering er ikke bekræftet med en rigtig testmail; ingen sådan mail er sendt i denne opgave."
+  ],
+  "senere_gallerirettelse": {
+    "dato": "2026-12-03",
+    "oenske": "Fjern det ekstra hvide i bunden af de tre galleribilleder.",
+    "aendring": "Tomme figcaption-elementer skjules uden reserveret højde. Photo-card har ens padding på alle sider: 0.5rem desktop og 0.35rem mobil. Billedfiler, billeddimensioner, beskæring og animationer er bevaret.",
+    "kontrol": "Typecheck og build bestod. 10 relevante Playwright-tests bestod på mobil og desktop. Før/efter-måling og screenshots ved 320, 390, 820 og 1440 px bekræfter uændrede billeddimensioner, ens smal ramme og ingen vandret overflow.",
+    "offentliggjort": false
+  }
+}

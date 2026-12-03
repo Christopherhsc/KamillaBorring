@@ -1,0 +1,275 @@
+<section class="contact-faq section" id="spoergsmaal" tabindex="-1" aria-labelledby="faq-title">
+  <div class="container contact-faq__layout">
+    <aside class="contact" id="kontakt" tabindex="-1" aria-labelledby="contact-title">
+      <p class="eyebrow"><span [appContent]="content.etiket"></span></p>
+      <h2 id="contact-title">
+        <span [appContent]="content.overskrift"></span>{{ ' '
+        }}<em [appContent]="content.fremhaevet"></em>
+      </h2>
+      <div class="content-copy" contentMode="block" [appContent]="content.tekst"></div>
+      <form
+        #contactForm
+        class="contact-form"
+        id="kontaktformular"
+        tabindex="-1"
+        aria-labelledby="contact-form-title"
+        [attr.aria-busy]="sending()"
+        [formGroup]="details"
+        (submit)="submit($event)"
+        novalidate
+      >
+        <h3 id="contact-form-title" [appContent]="formContent.overskrift"></h3>
+        <div
+          class="contact-form__intro content-copy"
+          contentMode="block"
+          [appContent]="formContent.tekst"
+        ></div>
+        @if (submitted()) {
+          <div
+            #submissionStatus
+            class="contact-form__hint content-copy"
+            role="status"
+            tabindex="-1"
+            contentMode="block"
+            [appContent]="formContent.indsendt"
+          ></div>
+        } @else {
+          <input
+            #botcheckInput
+            type="checkbox"
+            name="botcheck"
+            hidden
+            tabindex="-1"
+            autocomplete="off"
+            [checked]="botcheck()"
+            (change)="botcheck.set(botcheckInput.checked)"
+          />
+          <p class="contact-form__progress-label" id="form-progress-label" aria-live="polite">
+            <span [appContent]="formContent.trin"></span> {{ step() }}
+            <span [appContent]="formContent.af"></span> 4
+          </p>
+          <progress [value]="step()" max="4" aria-labelledby="form-progress-label"></progress>
+
+          @switch (step()) {
+            @case (1) {
+              <fieldset
+                [attr.aria-describedby]="error() ? 'form-goals-hint form-error' : 'form-goals-hint'"
+              >
+                <legend
+                  #stepHeading
+                  tabindex="-1"
+                  [appContent]="formContent.maal_overskrift"
+                ></legend>
+                <div
+                  class="contact-form__hint content-copy"
+                  id="form-goals-hint"
+                  contentMode="block"
+                  [appContent]="formContent.maal_tekst"
+                ></div>
+                <div class="contact-form__options">
+                  @for (goal of formContent.maal; track $index; let index = $index) {
+                    <label class="contact-form__option">
+                      <input
+                        type="checkbox"
+                        name="goals"
+                        [value]="goal | contentText"
+                        [checked]="selectedGoals().includes(index)"
+                        (change)="toggleGoal(index, $event)"
+                      />
+                      <span [appContent]="goal"></span>
+                    </label>
+                  }
+                </div>
+              </fieldset>
+            }
+            @case (2) {
+              <fieldset
+                [attr.aria-describedby]="
+                  error() ? 'form-followup-hint form-error' : 'form-followup-hint'
+                "
+              >
+                <legend
+                  #stepHeading
+                  tabindex="-1"
+                  [appContent]="formContent.opfoelgning_overskrift"
+                ></legend>
+                <div
+                  class="contact-form__hint content-copy"
+                  id="form-followup-hint"
+                  contentMode="block"
+                  [appContent]="formContent.opfoelgning_tekst"
+                ></div>
+                <div class="contact-form__options">
+                  @for (option of formContent.opfoelgning; track $index; let index = $index) {
+                    <label class="contact-form__option">
+                      <input
+                        type="checkbox"
+                        name="follow-up"
+                        [value]="option | contentText"
+                        [checked]="selectedFollowUps().includes(index)"
+                        (change)="toggleFollowUp(index, $event)"
+                      />
+                      <span [appContent]="option"></span>
+                    </label>
+                  }
+                </div>
+              </fieldset>
+            }
+            @case (3) {
+              <fieldset>
+                <legend
+                  #stepHeading
+                  tabindex="-1"
+                  [appContent]="formContent.besked_overskrift"
+                ></legend>
+                <div
+                  class="contact-form__hint content-copy"
+                  id="form-message-hint"
+                  contentMode="block"
+                  [appContent]="formContent.besked_tekst"
+                ></div>
+                <label class="contact-form__field" for="contact-message">
+                  <span [appContent]="formContent.besked_felt"></span>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="6"
+                    maxlength="2500"
+                    aria-describedby="form-message-hint"
+                    [value]="message()"
+                    (input)="updateMessage($event)"
+                  ></textarea>
+                </label>
+              </fieldset>
+            }
+            @case (4) {
+              <fieldset [disabled]="sending()">
+                <legend
+                  #stepHeading
+                  tabindex="-1"
+                  [appContent]="formContent.kontakt_overskrift"
+                ></legend>
+                <div
+                  class="contact-form__hint content-copy"
+                  contentMode="block"
+                  [appContent]="formContent.paakraevet"
+                ></div>
+                <div class="contact-form__fields">
+                  <label class="contact-form__field" for="contact-first-name">
+                    <span
+                      ><span [appContent]="formContent.fornavn"></span>
+                      <span aria-hidden="true">*</span></span
+                    >
+                    <input
+                      id="contact-first-name"
+                      formControlName="firstName"
+                      autocomplete="given-name"
+                      required
+                      maxlength="100"
+                      [attr.aria-invalid]="isInvalid('firstName')"
+                      [attr.aria-describedby]="isInvalid('firstName') ? 'form-error' : null"
+                    />
+                  </label>
+                  <label class="contact-form__field" for="contact-last-name">
+                    <span
+                      ><span [appContent]="formContent.efternavn"></span>
+                      <span aria-hidden="true">*</span></span
+                    >
+                    <input
+                      id="contact-last-name"
+                      formControlName="lastName"
+                      autocomplete="family-name"
+                      required
+                      maxlength="100"
+                      [attr.aria-invalid]="isInvalid('lastName')"
+                      [attr.aria-describedby]="isInvalid('lastName') ? 'form-error' : null"
+                    />
+                  </label>
+                  <label class="contact-form__field contact-form__field--full" for="contact-email">
+                    <span
+                      ><span [appContent]="formContent.email"></span>
+                      <span aria-hidden="true">*</span></span
+                    >
+                    <input
+                      id="contact-email"
+                      formControlName="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      maxlength="254"
+                      [attr.aria-invalid]="isInvalid('email')"
+                      [attr.aria-describedby]="isInvalid('email') ? 'form-error' : null"
+                    />
+                  </label>
+                  <label class="contact-form__field contact-form__field--full" for="contact-phone">
+                    <span
+                      ><span [appContent]="formContent.telefon"></span>
+                      <span aria-hidden="true">*</span></span
+                    >
+                    <input
+                      id="contact-phone"
+                      formControlName="phone"
+                      type="tel"
+                      autocomplete="tel"
+                      required
+                      maxlength="40"
+                      [attr.aria-invalid]="isInvalid('phone')"
+                      [attr.aria-describedby]="isInvalid('phone') ? 'form-error' : null"
+                    />
+                  </label>
+                </div>
+              </fieldset>
+            }
+          }
+          @if (error()) {
+            <div
+              class="contact-form__error content-copy"
+              id="form-error"
+              role="alert"
+              contentMode="block"
+              [appContent]="error()"
+            ></div>
+          }
+          @if (step() === 4) {
+            <div
+              class="contact-form__email-note content-copy"
+              id="email-note"
+              contentMode="block"
+              [appContent]="hasFormKey ? formContent.email_info : formContent.email_mangler"
+            ></div>
+          }
+          <div class="contact-form__actions">
+            @if (step() > 1) {
+              <button
+                class="button button--outline"
+                type="button"
+                (click)="previous()"
+                [disabled]="sending()"
+              >
+                <span [appContent]="formContent.tilbage"></span>
+              </button>
+            }
+            @if (step() < 4) {
+              <button class="button button--primary" type="submit">
+                <span [appContent]="formContent.naeste"></span>
+              </button>
+            } @else {
+              <button
+                class="button button--primary"
+                type="submit"
+                [disabled]="sending()"
+                aria-describedby="email-note"
+              >
+                <span [appContent]="sending() ? formContent.sender : formContent.send"></span>
+              </button>
+            }
+          </div>
+        }
+      </form>
+    </aside>
+    <div class="faq">
+      <app-section-heading [title]="content.faq_overskrift" headingId="faq-title" />
+      <app-accordion [items]="faqs" />
+    </div>
+  </div>
+</section>

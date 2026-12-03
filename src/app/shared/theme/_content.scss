@@ -1,0 +1,67 @@
+// HTML supplied through content JSON is outside Angular's scoped component styles.
+.content-copy {
+  margin: 0 0 1em;
+  overflow-wrap: anywhere;
+
+  > :first-child {
+    margin-top: 0;
+  }
+  > :last-child {
+    margin-bottom: 0;
+  }
+  p {
+    margin-top: 0;
+  }
+  ul,
+  ol {
+    padding-inline-start: 1.5em;
+  }
+  li + li {
+    margin-top: 0.25em;
+  }
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+  pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 0.4em 0.6em;
+    border: 1px solid var(--color-line);
+    text-align: start;
+  }
+}
+
+// Keep links in a service description above the card's article-opening overlay.
+.service-card .content-copy a {
+  position: relative;
+  z-index: 1;
+}
+
+.quote-copy > :first-child::before {
+  content: '“';
+}
+.quote-copy > :last-child::after {
+  content: '”';
+}
+
+.article-dialog__content > p {
+  margin-bottom: var(--space-6);
+}
+.article-dialog__content > :last-child {
+  margin-bottom: 0;
+}

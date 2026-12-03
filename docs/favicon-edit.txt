@@ -1,0 +1,15 @@
+BC favicon — December 2, 2026
+
+Source: the user's attached brown overlapping serif BC monogram on a pale cream square.
+Mode: built-in image_gen editing, transparent_background: false.
+Project source: public/assets/favicon-bc-source.png (cropped output).
+Exports: public/assets/favicon-bc.svg, public/assets/favicon-bc-32.png,
+public/favicon.ico (16, 32 and 48 px), and public/assets/favicon.svg (legacy alias).
+
+The SVG embeds a 256 px PNG from the cropped image; it does not recreate the
+lettering with fonts or traced paths. The PNG and ICO frames are resized from
+the same source with macOS sips. All active icon links use ?v=bc-20261202.
+The page title remains Borring Coaching – Building Dreams.
+
+Final built-in edit prompt:
+Edit target: the user's LARGE square image with a dark brown, fine serif overlapping BC monogram on a pale warm cream background. The other image is a tiny old grey-and-white outlined BC favicon; IGNORE that old favicon entirely. Asset purpose: browser favicon for Borring Coaching. Make ONLY a tighter square crop of the user's large brown-on-cream logo. Preserve the EXACT B and C letter shapes, their fine thick/thin serif strokes, relative positions, overlap, proportions, brown color and cream background. Do not redraw, retype, restyle or reinterpret the logo; do not thicken strokes or add anything. Crop away only excess empty outer cream margin so the monogram occupies about 90% of the square's height, centered, with all letter tips fully inside and a small even safety margin. On the displayed 1254x1254 source, the intended square crop is approximately x=216 to1016, y=240 to1040 (800x800 area). Keep the original subtle background appearance. Return only the square cropped asset, no mockup, frame, text, multiple variants or extra imagery.

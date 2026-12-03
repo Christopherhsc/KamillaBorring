@@ -1,0 +1,13 @@
+:host {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: var(--color-pink);
+}
+
+svg {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}

@@ -1,0 +1,62 @@
+<section class="hero" id="hero" tabindex="-1" aria-labelledby="hero-title">
+  <div class="hero__visual" aria-hidden="true">
+    <picture>
+      <source
+        media="(max-width: 760px)"
+        [srcset]="content.billede_mobil"
+        width="720"
+        height="1280"
+      />
+      <img [src]="content.billede" alt="" width="1365" height="2048" fetchpriority="high" />
+    </picture>
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <h1 id="hero-title">
+        <span
+          class="hero__title-line"
+          appScrollReveal
+          [revealDelay]="150"
+          [appContent]="content.overskrift"
+        ></span>
+        <span class="hero__title-line" appScrollReveal [revealDelay]="400"
+          ><em [appContent]="content.fremhaevet"></em
+        ></span>
+      </h1>
+      <div
+        class="hero__intro content-copy"
+        appScrollReveal
+        [revealDelay]="650"
+        contentMode="block"
+        [appContent]="content.tekst"
+      ></div>
+      <div class="hero__programs">
+        <app-program-card
+          appScrollReveal
+          [revealDelay]="850"
+          [title]="content.forloeb[0].titel"
+          [description]="content.forloeb[0].tekst"
+          [label]="content.kort_knap"
+          [target]="mobileLayout() ? '#kontaktformular' : '#klient-forloeb'"
+        />
+        <app-program-card
+          appScrollReveal
+          [revealDelay]="1050"
+          [title]="content.forloeb[1].titel"
+          [description]="content.forloeb[1].tekst"
+          [label]="content.kort_knap"
+          variant="dark"
+          [target]="mobileLayout() ? '#kontaktformular' : '#atlet-forloeb'"
+        />
+      </div>
+      <a
+        class="button button--outline hero__contact"
+        href="/#kontaktformular"
+        appScrollReveal
+        [revealDelay]="1150"
+      >
+        <span [appContent]="content.menu.kontakt"></span>
+      </a>
+    </div>
+  </div>
+</section>

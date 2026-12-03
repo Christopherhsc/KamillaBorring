@@ -1,0 +1,35 @@
+<header class="toolbar">
+  <div class="toolbar__inner container">
+    <a class="brand" href="/#hero" aria-label="Borring Coaching – forside" (click)="closeMenu()">
+      <img [src]="content.logo" alt="Borring Coaching" width="1559" height="1009" />
+    </a>
+
+    <button
+      #menuButton
+      class="menu-toggle"
+      type="button"
+      aria-controls="primary-navigation"
+      [attr.aria-expanded]="menuOpen()"
+      (click)="toggleMenu()"
+    >
+      <span [appContent]="menuOpen() ? content.luk : content.aabn"></span>
+      <span class="menu-toggle__icon" [class.is-open]="menuOpen()" aria-hidden="true"></span>
+    </button>
+
+    <nav
+      id="primary-navigation"
+      class="navigation"
+      [class.navigation--open]="menuOpen()"
+      aria-label="Hovednavigation"
+    >
+      <a href="/#moed-kamilla" (click)="closeMenu()"><span [appContent]="content.om_mig"></span></a>
+      <a href="/#klienter" (click)="closeMenu()"><span [appContent]="content.klienter"></span></a>
+      <a href="/#spoergsmaal" (click)="closeMenu()"
+        ><span [appContent]="content.spoergsmaal"></span
+      ></a>
+      <a class="navigation__mobile-contact" [href]="bookingHref" (click)="closeMenu()"
+        ><span [appContent]="content.kontakt"></span
+      ></a>
+    </nav>
+  </div>
+</header>

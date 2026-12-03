@@ -1,0 +1,104 @@
+{
+  "source": "Hjemmeside.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "checks": [
+        { "selector": "#primary-navigation > a:nth-child(1)", "text": "Mød Kamilla" },
+        { "selector": "#primary-navigation > a:nth-child(2)", "text": "Klienter" },
+        { "selector": "#primary-navigation > a:nth-child(3)", "text": "Spørgsmål" },
+        { "selector": ".toolbar__contact", "text": "Lad os tage en snak" },
+        { "selector": ".navigation__mobile-contact", "text": "Lad os tage en snak" },
+        { "selector": ".hero__copy > .eyebrow", "text": "Autoriseret klinisk diætist & personlig træner · Coach" },
+        { "selector": "#hero-title > .hero__title-line:nth-child(1)", "text": "Sunde vaner." },
+        { "selector": "#hero-title > .hero__title-line:nth-child(2)", "text": "Stærkere dig." },
+        { "selector": ".hero__intro", "text": "Bliv stærkere – både fysisk og mentalt. Skab sunde vaner og nå dine mål, uanset om de handler om sundhed eller performance." },
+        { "selector": ".hero__programs app-program-card:nth-child(1) h2", "text": "Klient forløb" },
+        { "selector": ".hero__programs app-program-card:nth-child(1) p", "text": "Alt mit materiale + ugentlig sparring" },
+        { "selector": ".hero__programs app-program-card:nth-child(2) h2", "text": "Atlet forløb" },
+        { "selector": ".hero__programs app-program-card:nth-child(2) p", "text": "Personlig plan og tæt opfølgning" }
+      ]
+    },
+    {
+      "page": 2,
+      "checks": [
+        { "selector": ".about .section-label", "text": "Om mig" },
+        { "selector": "#about-title", "text": "Hej, jeg er Kamilla" },
+        { "selector": ".biography > p:nth-child(1)", "text": "Jeg har altid haft en stor passion for mad, bevægelse og fysisk udvikling. Gennem mit arbejde har jeg opnået erfaring med blandt andet atleter, mave- og tarmsygdomme, spiseforstyrrelser, vægttab og muskelopbygning. Det har givet mig en bred faglig forståelse for de forskellige behov og udfordringer, der kan være forbundet med kost og træning." },
+        { "selector": ".biography > p:nth-child(2)", "text": "Et godt forløb handler, for mig, først og fremmest om tillid og ærlighed. Det handler om styrke – både fysisk og mentalt, om madro, livsglæde og om at skabe gode vaner, der giver plads til livet." },
+        { "selector": ".biography > p:nth-child(3)", "text": "Jeg har selv oplevet, hvordan forholdet til mad og træning kan blive præget af ydre idealer frem for trivsel. I dag ved jeg hvordan jeg kan forfølge mine ambitioner uden at gå på kompromis med min livsglæde." },
+        { "selector": ".biography > p:nth-child(4)", "text": "Uanset om dit mål er mere balance i hverdagen, en stærkere krop eller bedre performance, tager vi udgangspunkt i dig, dine behov og din hverdag." },
+        { "selector": ".photo-card[data-photo-index='0'] figcaption", "text": "Kamilla · Bodybuilding" },
+        { "selector": ".insurance-card:nth-child(1) h3", "text": "Sygeforsikring \"danmark\"" },
+        { "selector": ".insurance-card:nth-child(1) > p", "text": "Er du medlem af Sygeforsikring \"danmark\"? Som medlem af gruppe 5, 1 eller 2 kan du få tilskud til vejledning hos en autoriseret klinisk diætist." },
+        { "selector": ".insurance-card:nth-child(1) .insurance-card__links > a:nth-child(1)", "text": "Undersøg dækning" },
+        { "selector": ".insurance-card:nth-child(1) .insurance-card__links > a:nth-child(2)", "text": "Se tilskud og betingelser" },
+        { "selector": ".insurance-card:nth-child(2) h3", "text": "Sundhedsforsikring" },
+        { "selector": ".insurance-card:nth-child(2) > p:not(.insurance-card__note)", "text": "Flere sundhedsforsikringer tilbyder hel eller delvis dækning af diætistvejledning. Det kan bl.a. være gennem PFA, Danica, Dansk Sundhedssikring, AP Pension, Gjensidige eller IF." },
+        { "selector": ".insurance-card:nth-child(2) > a", "text": "Undersøg din dækning" },
+        { "selector": ".insurance-card:nth-child(2) > .insurance-card__note", "text": "Kontakt dit forsikringsselskab og spørg til dækning hos en autoriseret klinisk diætist. Husk at få godkendelse inden opstart." },
+        { "selector": ".qualifications > div:nth-child(1) dt", "text": "Autoriseret Klinisk diætist" },
+        { "selector": ".qualifications > div:nth-child(1) dd", "text": "Uddannet fra Københavns Professionshøjskole" },
+        { "selector": ".qualifications > div:nth-child(2) dt", "text": "Certificeret Personlig træner" },
+        { "selector": ".qualifications > div:nth-child(2) dd", "text": "Uddannet hos Fitness Institute" },
+        { "selector": ".qualifications > div:nth-child(3) dt", "text": "4 års erhvervserfaring med" },
+        { "selector": ".qualifications > div:nth-child(3) dd", "text": "Atleter, Mave-/tarmsygdomme, Spiseforstyrrelser, Vægttab & Muskelopbygning" }
+      ]
+    },
+    {
+      "page": 3,
+      "checks": [
+        { "selector": "#testimonials-title", "text": "Mine klienter siger..." },
+        { "selector": ".story-copy > .eyebrow", "text": "Klientudtalelser" },
+        { "selector": ".story-quote-panel:nth-child(1) blockquote p", "text": "“Jeg har haft et 4 måneders forløb med personlig træning og kostvejledning hos Kamilla, som i høj grad kan anbefales! Kamilla er god til at udfordre og presse én til at yde sit bedste, samtidig med at der er plads til grin. Jeg er blevet stærkere, taget på i muskel og tabt fedt, og jeg er blevet mere selvsikker i min træning, men det jeg har sat mest pris på ved forløbet er min nyfundne glæde ved at træne og bruge kroppen.”" },
+        { "selector": ".story-quote-panel:nth-child(1) figcaption", "text": "Agnes" },
+        { "selector": ".reviews-action > .button", "text": "Læs flere klienthistorier" },
+        { "selector": ".services-heading .eyebrow", "text": "Ydelser" },
+        { "selector": "#services-title", "text": "Det kan jeg hjælpe dig med." },
+        { "selector": ".services-heading > p", "text": "En helhedsorienteret tilgang, hvor træning, ernæring, vaner og mental balance spiller sammen – uanset om du vil blive stærkere, sundere eller præstere på scenen." },
+        { "selector": ".service-card:nth-child(1) h3", "text": "Styrke & performance" },
+        { "selector": ".service-card:nth-child(1) .service-copy > p", "text": "Opbyg styrke, muskelmasse og kapacitet med målrettet træning, der passer til dit niveau og din hverdag." },
+        { "selector": ".service-card:nth-child(2) h3", "text": "Ernæring & sundhed" },
+        { "selector": ".service-card:nth-child(2) .service-copy > p", "text": "Få en kost, der understøtter dine mål, din præstation og din sundhed – uden unødige forbud." },
+        { "selector": ".service-card:nth-child(3) h3", "text": "Vaner & balance" },
+        { "selector": ".service-card:nth-child(3) .service-copy > p", "text": "Skab holdbare rutiner og en hverdag i balance, så du kan fastholde dine resultater – også på den lange bane." },
+        { "selector": ".service-card:nth-child(4) h3", "text": "Konkurrence & posing" },
+        { "selector": ".service-card:nth-child(4) .service-copy > p", "text": "Specialiseret sparring til dig, der vil stille op i fitness – med fokus på struktur, formtop, posering og hele processen." }
+      ]
+    },
+    {
+      "page": 4,
+      "checks": [
+        { "selector": ".contact > .eyebrow", "text": "Kom i gang" },
+        { "selector": "#contact-title", "text": "Skal vi tage første skridt sammen?" },
+        { "selector": ".contact > p:not(.eyebrow):not(.contact__note)", "text": "Uanset om du drømmer om at blive stærkere, skabe sundere vaner, optimere din performance eller forberede dig til konkurrence, så hjælper jeg dig med en plan, der passer til dig." },
+        { "selector": ".contact > .button", "text": "Book gratis forsamtale" },
+        { "selector": "#faq-title", "text": "Måske tænker du på...." },
+        { "selector": "#kalorier summary > span:nth-child(1)", "text": "Skal jeg tælle kalorier?" },
+        { "selector": "#atleter summary > span:nth-child(1)", "text": "Er det kun for atleter?" },
+        { "selector": "#opfoelgning summary > span:nth-child(1)", "text": "Hvor ofte har vi kontakt?" },
+        { "selector": "#tilskud summary > span:nth-child(1)", "text": "Hvilke forsikringer kan give tilskud?" },
+        { "selector": "#tilskud .accordion__answer > p:nth-child(1)", "text": "Sygeforsikringen \"danmark\": Medlemmer af Gruppe 5, 1 og 2 kan få tilskud til diætistkonsultationer hos en privatpraktiserende, autoriseret klinisk diætist, når betingelserne er opfyldt. Konsultationen skal være udført i Danmark. Ved onlinekonsultation kræves elektronisk indberetning fra diætisten." },
+        { "selector": "#tilskud .accordion__answer > p:nth-child(2)", "text": "Sundhedsforsikring: Nogle ordninger dækker diætistbehandling. Spørg dit forsikringsselskab inden opstart, om et forløb hos Kamilla er dækket, og om det skal godkendes på forhånd. Tilskud gælder ikke automatisk hele et coaching- eller træningsforløb." },
+        { "selector": "#tilskud .accordion__answer > a", "text": "Se betingelserne hos \"danmark\"" },
+        { "selector": ".footer__role", "text": "Autoriseret klinisk diætist & personlig træner" },
+        { "selector": ".footer__top", "text": "Til toppen" }
+      ]
+    }
+  ],
+  "notCovered": [
+    "After the PDF audit, the user requested Om Mig in the header instead of the PDF's Mød Kamilla. The page 1 reference preserves the PDF source wording; this header difference is intentional.",
+    "This reference transcribes customer-facing copy from PDF text and raster screenshots, preserving unusual spelling, capitalization and punctuation. Collapse only layout whitespace during comparison.",
+    "Source title case is used for CSS-styled uppercase labels. The hero's ornamental bullet before Coach is represented by the site's existing middle-dot separator. Typographic transformation and decorative glyphs are separate visual considerations.",
+    "Remove sr-only and aria-hidden descendants before visible-copy comparison, especially the FAQ new-tab hint and decorative rating. Do not remove elements merely because a mobile menu, testimonial panel, or FAQ disclosure is currently closed.",
+    "The first three FAQ answers are closed in the PDF; their existing text cannot be checked against this document and is retained.",
+    "Expanded programme details are not present in the PDF and are retained. Program-card accessibility/navigation label 'Læs om forløbet' is also additional site UI.",
+    "The later requested Sofie example testimonial, video controls and chapter counter are retained. The visible Foreløbigt eksempel label was subsequently removed at the user's request.",
+    "The later supplied footer business-card contacts, Instagram account, QR placeholder, focus labels and booking placeholders are retained.",
+    "The later photo-gallery captions På scenen and Styrketræning are retained; the PDF visibly supplies only Kamilla · Bodybuilding.",
+    "Review-placeholder notices, booking-dialog messages, responsive-menu controls and carousel controls are site interactions not specified as PDF copy.",
+    "The PDF note 'nice hvis man kunne have sådan en “rulle” i bunden', hand-drawn arrow, dashed separator, section-number correction, overlaid white paint and Edit site UI are annotations or editor artifacts, not public text.",
+    "Both price/binding lines on the hero programme cards are crossed out and must stay absent. Covered old headlines, biography and testimonials are superseded by the replacement text.",
+    "Embedded logo lettering is Borring Coaching and is an image, rather than a separately selectable text block. Decorative arrows, numbered section markers and stars are not wording checks."
+  ]
+}

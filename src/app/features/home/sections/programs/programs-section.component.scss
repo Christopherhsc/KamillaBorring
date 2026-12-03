@@ -1,0 +1,50 @@
+:host {
+  display: block;
+}
+.programs {
+  background: var(--color-sand);
+}
+.programs__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+.program {
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  background: var(--color-paper);
+  border-radius: var(--radius-card);
+  scroll-margin-top: 2rem;
+}
+.program--dark {
+  background: var(--color-forest);
+  color: var(--color-paper);
+  .button:focus-visible {
+    outline-color: var(--color-pink);
+  }
+}
+h3 {
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+.program > .content-copy {
+  opacity: 0.9;
+}
+ul {
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+li {
+  border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  padding-block: 0.75rem;
+  margin: 0;
+}
+.programs__note {
+  margin: 2rem 0 0;
+  color: var(--color-muted);
+}
+@media (max-width: 760px) {
+  :host {
+    display: none;
+  }
+}

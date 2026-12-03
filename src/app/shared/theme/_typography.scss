@@ -1,0 +1,63 @@
+@font-face {
+  font-family: 'Studio';
+  src: url('/assets/sans-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Studio';
+  src: url('/assets/sans-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Editorial';
+  src: url('/assets/editorial-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+body {
+  font: 400 1rem/1.7 var(--font-body);
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  text-wrap: balance;
+}
+h1,
+h2 {
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+h2 {
+  font-size: clamp(2.5rem, 4.8vw, 4.8rem);
+}
+h3 {
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+p {
+  text-wrap: pretty;
+}
+.eyebrow {
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+.editorial {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+}

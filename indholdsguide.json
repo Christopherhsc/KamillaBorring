@@ -1,0 +1,284 @@
+{
+  "section_1": {
+    "menu": {
+      "logo": "/assets/borring-coaching-logo-white.png",
+      "gaa_til_indhold": "Gå til indhold",
+      "om_mig": "Om Mig",
+      "klienter": "Klienter",
+      "spoergsmaal": "Spørgsmål",
+      "kontakt": "Lad os tage en snak",
+      "aabn": "Menu",
+      "luk": "Luk"
+    },
+    "titel_linje_1": "Autoriseret klinisk diætist",
+    "titel_linje_2": "& personlig træner ·",
+    "coach": "Coach",
+    "overskrift": "Klinisk Diætist",
+    "fremhaevet": "Personlig Træner",
+    "tekst": "‘Building Dreams’ – én beslutning, én vane og ét skridt ad gangen. Alle drømme starter med en ambition, men det er handlingerne, der fører dig i mål. Sammen bygger vi stærke vaner, udvikler dit potentiale & skaber resultater, der holder. Både fysisk og mentalt.",
+    "billede": "/assets/kamilla-portrait.jpg",
+    "billede_mobil": "/assets/kamilla-story-intro-portrait-poster.jpg",
+    "forloeb": [
+      {
+        "titel": "Klient forløb",
+        "tekst": "Personlig vejledning i kost og træning baseret ud fra dine behov, mål og forudsætninger."
+      },
+      {
+        "titel": "Atlet forløb",
+        "tekst": "Målrettet kost- og træningsvejledning med fokus på præstation, udvikling og optimering af din sportslige performance."
+      }
+    ],
+    "kort_knap": "Læs om forløbet"
+  },
+  "section_2": {
+    "etiket": "Om mig",
+    "overskrift": "Hej, jeg er",
+    "navn": "Kamilla",
+    "tekst": [
+      "Jeg har altid haft en stor passion for mad, bevægelse og fysisk udvikling. Gennem mit arbejde har jeg opnået erfaring med blandt andet atleter, mave- og tarmsygdomme, spiseforstyrrelser, vægttab og muskelopbygning. Det har givet mig en bred faglig forståelse for de forskellige behov og udfordringer, der kan være forbundet med kost og træning.",
+      "Et godt forløb handler, for mig, først og fremmest om tillid og ærlighed. Det handler om styrke – både fysisk og mentalt, om madro, livsglæde og om at skabe gode vaner, der giver plads til livet.",
+      "Jeg har selv oplevet, hvordan forholdet til mad og træning kan blive præget af ydre idealer frem for trivsel. I dag ved jeg hvordan jeg kan forfølge mine ambitioner uden at gå på kompromis med min livsglæde.",
+      "Uanset om dit mål er mere balance i hverdagen, en stærkere krop eller bedre performance, tager vi udgangspunkt i dig, dine behov og din hverdag."
+    ],
+    "billede": "/assets/kamilla-bodybuilding-portrait.jpg",
+    "billeder": [
+      {
+        "billede": "/assets/kamilla-bodybuilding-pose.jpg",
+        "tekst": ""
+      },
+      {
+        "billede": "/assets/kamilla-bodybuilding-stage.jpg",
+        "tekst": ""
+      },
+      {
+        "billede": "/assets/kamilla-training.jpg",
+        "tekst": ""
+      }
+    ],
+    "forsikringer": [
+      {
+        "titel": "Sygeforsikring \"danmark\"",
+        "tekst": "Er du medlem af Sygeforsikring \"danmark\"? Som medlem af gruppe 5, 1 eller 2 kan du få tilskud til vejledning hos en autoriseret klinisk diætist.",
+        "knap": "Undersøg dækning",
+        "ekstra_knap": "Se tilskud og betingelser"
+      },
+      {
+        "titel": "Sundhedsforsikring",
+        "tekst": "Flere sundhedsforsikringer tilbyder hel eller delvis dækning af diætistvejledning. Det kan bl.a. være gennem PFA, Danica, Dansk Sundhedssikring, AP Pension, Gjensidige eller IF.",
+        "knap": "Undersøg din dækning",
+        "note": "Kontakt dit forsikringsselskab og spørg til dækning. Husk at få godkendelse inden opstart."
+      }
+    ],
+    "uddannelse": [
+      {
+        "titel": "Autoriseret Klinisk diætist",
+        "tekst": "Uddannet fra Københavns Professionshøjskole"
+      },
+      {
+        "titel": "Certificeret Personlig træner",
+        "tekst": "Uddannet hos Fitness Institute"
+      },
+      {
+        "titel": "4 års erhvervserfaring med",
+        "tekst": "Atleter, Mave-/tarmsygdomme, Spiseforstyrrelser, Vægttab & Muskelopbygning"
+      }
+    ]
+  },
+  "section_3": {
+    "etiket": "Klientudtalelser",
+    "afsnit": "Afsnit",
+    "overskrift": "Mine klienter",
+    "fremhaevet": "siger...",
+    "klienter": [
+      {
+        "navn": "Agnes",
+        "tekst": "Jeg har haft et 4 måneders forløb med personlig træning og kostvejledning hos Kamilla, som i høj grad kan anbefales! Kamilla er god til at udfordre og presse én til at yde sit bedste, samtidig med at der er plads til grin. Jeg er blevet stærkere, taget på i muskel og tabt fedt, og jeg er blevet mere selvsikker i min træning, men det jeg har sat mest pris på ved forløbet er min nyfundne glæde ved at træne og bruge kroppen.",
+        "billede": "/assets/kamilla-story-katrine-wide-poster.jpg",
+        "billede_mobil": "/assets/kamilla-story-katrine-portrait-poster.jpg"
+      },
+      {
+        "navn": "Sofie",
+        "tekst": "Jeg har fået mere glæde ved at træne og føler mig stærkere i min hverdag. Kamilla møder mig der, hvor jeg er, og hjælper mig med at finde en god balance mellem træning, mad og livet omkring mig. Jeg går fra træningen med mere energi og lyst til at fortsætte.",
+        "billede": "/assets/kamilla-story-karoline-wide-poster.jpg",
+        "billede_mobil": "/assets/kamilla-story-karoline-portrait-poster.jpg"
+      }
+    ],
+    "knap": "Trustpilot",
+    "trustpilot_tekst": "flere anmeldelser",
+    "trustpilot_logo": "/assets/trustpilot-logo.svg",
+    "besked": "Flere klienthistorier kommer snart."
+  },
+  "section_4": {
+    "etiket": "Ydelser",
+    "overskrift": "Det kan jeg",
+    "fremhaevet": "hjælpe dig med.",
+    "tekst": "En helhedsorienteret tilgang, hvor træning, ernæring, vaner og mental balance spiller sammen – uanset om du vil blive stærkere, sundere eller præstere på scenen.",
+    "ydelser": [
+      {
+        "titel": "Træning & Muskelopbygning",
+        "tekst": "Opbyg styrke, muskelmasse og kapacitet med målrettet træning, der passer til dit niveau og din hverdag. Jeg tilbyder fysisk personlig træning i Sporting Health Club.",
+        "artikeltekst": "Opbyg styrke, muskelmasse og kapacitet med målrettet træning, der passer til dit niveau og din hverdag. Jeg tilbyder fysisk personlig træning i Sporting Health Club.",
+        "billede": "/assets/kamilla-training.jpg",
+        "billede_mobil": "/assets/kamilla-training-portrait-poster.jpg"
+      },
+      {
+        "titel": "Kost & Ernæring",
+        "tekst": "Få personlig kostvejledning, der understøtter dine mål, behov og hverdag. Du får strategier til en hverdag i balance med fleksibilitet og madro.",
+        "artikeltekst": "Få personlig kostvejledning, der understøtter dine mål, behov og hverdag. Du får strategier til en hverdag i balance med fleksibilitet og madro.",
+        "billede": "/assets/kamilla-kost-figen.webp"
+      },
+      {
+        "titel": "Vaner & Livsstil",
+        "tekst": "Skab vaner, der holder – også når motivationen svinger og hverdagen er travl. Vi arbejder med struktur og små ændringer, der skaber store resultater på sigt.",
+        "artikeltekst": "Skab vaner, der holder – også når motivationen svinger og hverdagen er travl. Vi arbejder med struktur og små ændringer, der skaber store resultater på sigt.",
+        "billede": "/assets/kamilla-method.jpg"
+      },
+      {
+        "titel": "Sport & Posering",
+        "tekst": "Specialiseret coaching til atleter med fokus på konkurrence, ernæringsoptimering, posering og træning. Jeg tilbyder fysisk undervisning i Sporting Health Club.",
+        "artikeltekst": "Specialiseret coaching til atleter med fokus på konkurrence, ernæringsoptimering, posering og træning. Jeg tilbyder fysisk undervisning i Sporting Health Club.",
+        "billede": "/assets/kamilla-bodybuilding-stage.jpg"
+      }
+    ],
+    "laes_artikel": "Læs artikel",
+    "luk_artikel": "Luk artikel"
+  },
+  "section_5": {
+    "etiket": "Dine mål. Dit udgangspunkt.",
+    "overskrift": "Et forløb med",
+    "fremhaevet": "plads til dig.",
+    "forloeb": [
+      {
+        "etiket": "Til din hverdag",
+        "titel": "Klient forløb",
+        "tekst": "Til dig, der ønsker mere energi, mere ro omkring mad og vaner, der er til at holde fast i. Vi finder plads til den mad og bevægelse, du kan lide, i den hverdag, du har.",
+        "punkter": [
+          "Madvaner og måltider, der fungerer i praksis",
+          "Træning og bevægelse på dit niveau",
+          "Madro, overskud og plads til livet"
+        ]
+      },
+      {
+        "etiket": "Til din sport",
+        "titel": "Atlet forløb",
+        "tekst": "Til dig, der arbejder mod et sportsligt mål. Uanset om det handler om styrke, løb eller konkurrence, lægger vi en plan for, hvordan kost og træning kan spille sammen med din hverdag.",
+        "punkter": [
+          "Ernæring til din sport og træning",
+          "Posering, præsentation og sceneperformance",
+          "Retning med afsæt i dit niveau og dine mål"
+        ]
+      }
+    ],
+    "knap": "Lad os tage en snak",
+    "tekst": "Fælles for begge forløb: faglighed, struktur og plads til dig."
+  },
+  "section_6": {
+    "etiket": "Kom i gang",
+    "overskrift": "Skal vi tage første skridt",
+    "fremhaevet": "sammen?",
+    "tekst": "Uanset om du drømmer om at blive stærkere, skabe holdbare vaner, optimere din performance eller forberede dig til konkurrence, så hjælper jeg dig med en plan, der passer til dig.",
+    "knap": "Book gratis forsamtale",
+    "booking_besked": "Booking kommer snart.",
+    "faq_overskrift": "Måske tænker du på....",
+    "spoergsmaal": [
+      {
+        "spoergsmaal": "Skal jeg tælle kalorier?",
+        "svar": [
+          "Nej, ikke nødvendigvis. Kalorietælling kan være et nyttigt redskab, men det er ikke en forudsætning for at skabe resultater. Vi tager udgangspunkt i dine mål, behov og præferencer og finder en tilgang, der fungerer i din hverdag."
+        ]
+      },
+      {
+        "spoergsmaal": "Er det kun for atleter?",
+        "svar": [
+          "Slet ikke! Jeg hjælper alle, der ønsker at udvikle sig – uanset udgangspunkt og ambitionsniveau. Måske ønsker du at tabe dig, opbygge muskelmasse, forbedre dine vaner eller få mere energi og madro. Vi tager udgangspunkt i dig og dine mål."
+        ]
+      },
+      {
+        "spoergsmaal": "Hvor ofte har vi kontakt?",
+        "svar": [
+          "Så ofte du har brug for det. Uanset hvilket forløb du vælger, har du mulighed for løbende sparring med mig. Jeg bestræber mig på at besvare alle henvendelser inden for 24 timer, så du aldrig står alene med dine spørgsmål."
+        ]
+      },
+      {
+        "spoergsmaal": "Kan jeg få tilskud til et forløb?",
+        "svar": [
+          "Ja, i nogle tilfælde. Er du medlem af Sygeforsikringen \"danmark\", så kan du være berettiget til tilskud til konsultationer hos en autoriseret klinisk diætist, hvis betingelserne er opfyldt.",
+          "Nogle sundhedsforsikringer dækker også hos diætister. Kontakt dit forsikringsselskab for at høre, om du er dækket.",
+          "Vær opmærksom på, at tilskud og dækning afhænger af den enkelte ordning og ikke nødvendigvis omfatter hele forløbet."
+        ],
+        "link_tekst": "Se betingelserne hos \"danmark\""
+      }
+    ],
+    "kontaktformular": {
+      "overskrift": "Kontaktformular",
+      "tekst": "Drømmer du om at blive stærkere, skabe holdbare vaner eller udvikle dit potentiale? Fortæl mig lidt om dig selv og dine mål, så finder vi sammen ud af, hvordan jeg bedst kan hjælpe dig – uanset om du søger hjælp til kost, træning, online coaching, personlig træning eller posering.",
+      "trin": "Trin",
+      "af": "af",
+      "maal_overskrift": "Hvad drømmer du om at opnå ✨",
+      "maal_tekst": "Vælg de områder, der passer bedst til dig og dine nuværende mål.",
+      "maal": [
+        "✨ Skabe et holdbart vægttab",
+        "💪 Opbygge muskelmasse og blive stærkere",
+        "🌱 Få struktur på min kost, træning og vaner",
+        "🏃 Forbedre min sportslige præstation",
+        "🏆 Forberede mig til bodybuildingkonkurrence - inkl. posering"
+      ],
+      "opfoelgning_overskrift": "Hvordan foretrækker du opfølgning?",
+      "opfoelgning_tekst": "Du kan vælge flere muligheder. Jeg tilbyder fysisk personlig træning i Sporting Health Club.",
+      "opfoelgning": [
+        "Personlig Træning",
+        "Online Coaching",
+        "Poseringsundervisning",
+        "Ernæringsvejledning"
+      ],
+      "besked_overskrift": "Fortæl lidt om dig selv og dine mål",
+      "besked_tekst": "Beskriv gerne din hverdag, dine mål og den hjælp, du ønsker. Du kan også lade feltet stå tomt.",
+      "besked_felt": "Din besked",
+      "kontakt_overskrift": "Næsten færdig! Fortæl os om dig selv",
+      "fornavn": "Fornavn",
+      "efternavn": "Efternavn",
+      "email": "E-mail",
+      "telefon": "Telefon",
+      "paakraevet": "Felter markeret med * skal udfyldes.",
+      "tilbage": "Tilbage",
+      "naeste": "Næste",
+      "send": "Send henvendelse",
+      "sender": "Sender…",
+      "indsendt": "Tak, din henvendelse er indsendt.",
+      "afsendelse_fejl": "Din henvendelse kunne ikke indsendes. Dine svar er bevaret. Prøv igen, eller kontakt Kamilla via oplysningerne nederst på siden.",
+      "afsendelse_ukendt": "Vi kunne ikke bekræfte indsendelsen. Dine svar er bevaret. Prøv igen, eller kontakt Kamilla via oplysningerne nederst på siden.",
+      "email_info": "Dine svar sendes direkte til Kamilla, når du trykker på Send henvendelse.",
+      "email_emne": "Kontakt via Borring Coaching",
+      "maal_fejl": "Vælg mindst ét mål for at fortsætte.",
+      "opfoelgning_fejl": "Vælg mindst én form for opfølgning.",
+      "kontakt_fejl": "Udfyld fornavn, efternavn, en gyldig e-mailadresse og telefonnummer.",
+      "email_mangler": "Formularen er midlertidigt utilgængelig. Kontakt Kamilla via oplysningerne nederst på siden."
+    },
+    "bookingvindue": {
+      "luk": "Luk",
+      "navn": "Borring Coaching",
+      "overskrift": "En snak",
+      "fremhaevet": "om dig.",
+      "tekst": "Onlinebooking er endnu ikke tilgængelig. Du kan kontakte Kamilla via oplysningerne i footeren.",
+      "knap": "Tilbage til Kamilla"
+    }
+  },
+  "section_7": {
+    "logo": "/assets/borring-coaching-logo-white.png",
+    "navn": "Kamilla Borring",
+    "titel_linje_1": "Autoriseret Klinisk Diætist",
+    "titel_linje_2": "& Personlig Træner",
+    "telefon": "+45 50 66 97 31",
+    "email": "kontakt@borringcoaching.dk",
+    "instagram": "@kamillaborring",
+    "telefon_tekst": "Ring",
+    "email_tekst": "E-mail",
+    "instagram_tekst": "Instagram",
+    "qr_billede": "/assets/booking-qr.svg",
+    "booking_tekst": "Lad os tage en snak",
+    "qr_besked": "QR-kode kommer snart",
+    "fokus": ["Kost", "Træning", "Performance"],
+    "tekst": "Building Dreams",
+    "til_toppen": "Til toppen"
+  }
+}

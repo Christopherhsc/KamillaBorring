@@ -1,0 +1,29 @@
+Logo edit: Borring Coaching
+Mode: built-in image_gen image editing, transparent_background: true
+Source: public/assets/borring-coaching-logo.png
+Output: public/assets/borring-coaching-logo-pink.png (1559 x 1009, RGBA)
+
+Final prompt:
+Use case: background-extraction
+Asset type: transparent website logo for Borring Coaching.
+Input image: the provided local image is the edit target, not merely inspiration.
+Primary request: Remove the entire beige paper background and recolor all existing dark logo lettering, separators, and rules to solid light pink #F0D5DD. Make the lettering crisp and slightly stronger for readability on a dark green website.
+Constraints: Faithfully preserve the original handwritten Borring signature shape, flourishes, proportions, and logo layout. Preserve the exact Danish wording, spelling, and accents. No redesign. No added graphics, texture, shadow, glow, outline, backdrop, or mockup. Actual transparent alpha background, including letter counters and surrounding space. Tight but comfortable transparent margins.
+Text, in the original hierarchy:
+Borring
+COACHING
+KLINISK DIÆTIST
+PERSONLIG TRÆNER · COACH
+SUNDE VANER · STÆRKERE DIG
+Keep the original horizontal separator details. Render at high resolution with clean anti-aliased edges.
+
+
+November 30, 2026 PDF revision
+Mode: built-in image_gen image editing, transparent_background: true
+Source: public/assets/borring-coaching-logo-pink.png
+Output: public/assets/borring-coaching-logo-white.png
+
+Final prompt:
+Edit the provided existing Borring Coaching logo. Asset: transparent website logo. Preserve the handwritten Borring signature shape and its sweeping flourishes, the exact lettering and the serif uppercase COACHING directly below, proportions and layout. Change all remaining lettering to pure white #FFFFFF. Completely remove every small text line and separator below COACHING (KLINISK DIÆTIST, PERSONLIG TRÆNER · COACH, SUNDE VANER · STÆRKERE DIG, horizontal rules). Keep just Borring and COACHING, with the B signature tail preserved. Clean smooth crisp edges without texture, speckling or stray pixels. Transparent background including letter counters. Tight comfortable transparent margins, landscape canvas. No redesign, no extra text, no shadow, no background.
+
+Verified on dark desktop and mobile website backgrounds. Original files retained.

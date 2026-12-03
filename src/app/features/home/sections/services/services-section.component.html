@@ -1,0 +1,95 @@
+<div class="services section" aria-labelledby="services-title">
+  <div class="container">
+    <div class="services-heading">
+      <div>
+        <p class="eyebrow" [appContent]="content.etiket"></p>
+        <h2 id="services-title">
+          <span [appContent]="content.overskrift"></span>{{ ' '
+          }}<em [appContent]="content.fremhaevet"></em>
+        </h2>
+      </div>
+      <div class="content-copy" contentMode="block" [appContent]="content.tekst"></div>
+    </div>
+    <ul
+      id="service-track"
+      class="service-track"
+      tabindex="0"
+      aria-label="Ydelser – rul vandret for at se alle"
+    >
+      @for (service of services; track service.title; let index = $index) {
+        <li #serviceCard class="service-card" appScrollReveal [revealDelay]="index * 300">
+          <img
+            [src]="service.image"
+            [style.object-position]="service.imagePosition"
+            alt=""
+            width="600"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="service-copy">
+            <div class="service-card-heading">
+              <app-service-icon [name]="service.icon" />
+              <h3 [appContent]="service.title"></h3>
+            </div>
+            <div class="content-copy" contentMode="block" [appContent]="service.description"></div>
+            <button
+              #articleTrigger
+              type="button"
+              class="service-article-link"
+              aria-haspopup="dialog"
+              aria-controls="service-article-dialog"
+              [attr.aria-label]="content.laes_artikel + ': ' + service.title | contentText"
+              (focus)="revealFocusedService(serviceCard, articleTrigger)"
+              (click)="openArticle(index, articleTrigger)"
+              [appContent]="content.laes_artikel"
+            ></button>
+          </div>
+        </li>
+      }
+    </ul>
+  </div>
+</div>
+
+<dialog
+  #articleDialog
+  id="service-article-dialog"
+  class="article-dialog"
+  aria-labelledby="service-article-title"
+  (close)="articleClosed()"
+  (pointerdown)="startBackdropClick($event)"
+  (click)="handleDialogClick($event)"
+>
+  @if (selectedArticle(); as article) {
+    <div class="article-dialog__header">
+      <h2 id="service-article-title" [appContent]="article.title"></h2>
+      <button
+        type="button"
+        class="article-dialog__close"
+        [attr.aria-label]="content.luk_artikel | contentText"
+        (click)="closeArticle()"
+        autofocus
+      >
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <div class="article-dialog__body" tabindex="0" [attr.aria-label]="article.title | contentText">
+      <div class="article-dialog__text">
+        <img
+          class="article-dialog__image"
+          [src]="article.image"
+          [style.object-position]="article.imagePosition"
+          alt=""
+          width="600"
+          height="450"
+          decoding="async"
+        />
+        <div
+          class="article-dialog__content content-copy"
+          contentMode="block"
+          [appContent]="article.article"
+        ></div>
+      </div>
+    </div>
+  }
+</dialog>
